@@ -1,0 +1,25 @@
+apiVersion: v1
+entries:
+  food:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-06-21T08:43:42.519230327Z"
+    description: A Helm chart for Kubernetes
+    digest: 1d91c6f90254845edb7091241f77fbae82544754b5d18079e0587b26364f0bf8
+    name: food
+    type: application
+    urls:
+    - food-0.1.0.tgz
+    version: 0.1.0
+  swiggy:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-06-21T08:43:42.519631297Z"
+    description: A Helm chart for Kubernetes
+    digest: 52fcfdb1d4f8dda6dce441b1180e03715d2c28a79f98074d9e1325aff5aeea39
+    name: swiggy
+    type: application
+    urls:
+    - Helm-demo/swiggy-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-06-21T08:43:42.518692355Z"
